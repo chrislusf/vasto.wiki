@@ -5,3 +5,5 @@ Design
 API
 
 FAQ
+
+[Get Started]
