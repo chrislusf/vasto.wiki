@@ -6,4 +6,4 @@ API
 
 FAQ
 
-[Get Started]
+[[Get Started]]
