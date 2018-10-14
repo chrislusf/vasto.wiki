@@ -15,7 +15,6 @@ vasto shell
   create cluster ks1 dc1 3 1
   use keyspace ks1
   desc ks1 dc1
-  delete cluster ks1 dc1
 
 // run these benchmarks
 time vasto bench --keyspace=ks1 -n 1 -t put -c 1
