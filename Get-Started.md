@@ -12,9 +12,9 @@ vasto store --dir=~/tmp/vasto3 --port 8281
 
 // start one vasto sehll
 vasto shell
-  create cluster ks1 dc1 3 1
-  use keyspace ks1
-  desc ks1 dc1
+> cluster.create ks1 3 1
+> cluster.use ks1
+> cluster.desc ks1
 
 // run these benchmarks
 time vasto bench --keyspace=ks1 -n 1 -t put -c 1
@@ -22,6 +22,6 @@ time vasto bench --keyspace=ks1 -n 1024000 -c 16
 
 // clean up
 vasto shell
-  delete cluster ks1 dc1
+> cluster.delete ks1
 
 ```
