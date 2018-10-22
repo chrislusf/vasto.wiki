@@ -17,8 +17,8 @@ vasto shell
 > cluster.desc ks1
 
 // run these benchmarks
-time vasto bench --keyspace=ks1 -n 1 -t put -c 1
-time vasto bench --keyspace=ks1 -n 1024000 -c 16
+time vasto bench --cluster=ks1 -n 1 -t put -c 1
+time vasto bench --cluster=ks1 -n 1024000 -c 16
 
 // clean up
 vasto shell
